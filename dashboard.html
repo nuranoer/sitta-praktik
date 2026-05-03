@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- ICON -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2 class="logo">SITTA</h2>
+
+        <ul>
+            <li><a href="stok.html"><i class="fa fa-book"></i> Bahan Ajar</a></li>
+            <li><a href="tracking.html"><i class="fa fa-truck"></i> Tracking</a></li>
+
+            <li class="menu-title">Laporan</li>
+            <li><a href="#"><i class="fa fa-chart-line"></i> Monitoring DO</a></li>
+            <li><a href="#"><i class="fa fa-file"></i> Rekap Bahan Ajar</a></li>
+
+            <li><a href="#"><i class="fa fa-history"></i> Histori</a></li>
+        </ul>
+
+        <a href="login.html" class="logout">
+            <i class="fa fa-sign-out-alt"></i> Logout
+        </a>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+        <h1>Dashboard Aplikasi SITTA</h1>
+        <h3 id="greeting"></h3>
+
+        <div class="card-container">
+            <div class="card">
+                <i class="fa fa-book"></i>
+                <h3>Bahan Ajar</h3>
+                <p>Kelola stok bahan ajar</p>
+            </div>
+
+            <div class="card">
+                <i class="fa fa-truck"></i>
+                <h3>Tracking</h3>
+                <p>Cek pengiriman</p>
+            </div>
+
+            <div class="card">
+                <i class="fa fa-chart-bar"></i>
+                <h3>Laporan</h3>
+                <p>Monitoring & Rekap</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
