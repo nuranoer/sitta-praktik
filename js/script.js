@@ -13,16 +13,38 @@ function login() {
     }
 }
 
-// GREETING DASHBOARD
-if (document.getElementById("greeting")) {
-    let jam = new Date().getHours();
-    let teks = "";
+// GREETING
+const greeting = document.getElementById("greeting");
+const hour = new Date().getHours();
 
-    if (jam < 12) teks = "Selamat pagi ☀️";
-    else if (jam < 18) teks = "Selamat siang 🌤️";
-    else teks = "Selamat malam 🌙";
+if (hour < 12) greeting.innerText = "Selamat Pagi 👋";
+else if (hour < 18) greeting.innerText = "Selamat Siang ☀️";
+else greeting.innerText = "Selamat Malam 🌙";
 
-    document.getElementById("greeting").innerText = teks;
+
+// AMBIL DATA
+const data = JSON.parse(localStorage.getItem("stok")) || [];
+
+// TOTAL BARANG
+document.getElementById("totalBarang").innerText = data.length;
+
+// TOTAL STOK
+let total = 0;
+data.forEach(item => {
+    total += parseInt(item.stok || 0);
+});
+document.getElementById("totalStok").innerText = total;
+
+
+// DATA TERBARU
+const list = document.getElementById("recentList");
+
+if (data.length === 0) {
+    list.innerHTML = "<li>Belum ada data</li>";
+} else {
+    data.slice(-5).reverse().forEach(item => {
+        list.innerHTML += `<li>${item.nama} - ${item.stok}</li>`;
+    });
 }
 
 // TRACKING

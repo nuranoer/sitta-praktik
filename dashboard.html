@@ -12,53 +12,54 @@
 <div class="layout">
 
     <!-- SIDEBAR -->
-    <div class="sidebar">
-        <h2 class="logo">SITTA</h2>
+    <div id="sidebar-container"></div>
 
-        <ul>
-            <li><a href="stok.html"><i class="fa fa-book"></i> Bahan Ajar</a></li>
-            <li><a href="tracking.html"><i class="fa fa-truck"></i> Tracking</a></li>
-
-            <li class="menu-title">Laporan</li>
-            <li><a href="#"><i class="fa fa-chart-line"></i> Monitoring DO</a></li>
-            <li><a href="#"><i class="fa fa-file"></i> Rekap Bahan Ajar</a></li>
-
-            <li><a href="#"><i class="fa fa-history"></i> Histori</a></li>
-        </ul>
-
-        <a href="login.html" class="logout">
-            <i class="fa fa-sign-out-alt"></i> Logout
-        </a>
-    </div>
-
-    <!-- MAIN CONTENT -->
+    <!-- MAIN -->
     <div class="main">
         <h1>Dashboard Aplikasi SITTA</h1>
         <h3 id="greeting"></h3>
 
+        <!-- CARD -->
         <div class="card-container">
+
             <div class="card">
                 <i class="fa fa-book"></i>
-                <h3>Bahan Ajar</h3>
-                <p>Kelola stok bahan ajar</p>
+                <h2 id="totalBarang">0</h2>
+                <p>Total Bahan Ajar</p>
+            </div>
+
+            <div class="card">
+                <i class="fa fa-box"></i>
+                <h2 id="totalStok">0</h2>
+                <p>Total Stok</p>
             </div>
 
             <div class="card">
                 <i class="fa fa-truck"></i>
-                <h3>Tracking</h3>
-                <p>Cek pengiriman</p>
+                <h2>12</h2>
+                <p>Pengiriman</p>
             </div>
 
-            <div class="card">
-                <i class="fa fa-chart-bar"></i>
-                <h3>Laporan</h3>
-                <p>Monitoring & Rekap</p>
-            </div>
         </div>
+
+        <!-- QUICK MENU -->
+        <div class="quick-menu">
+            <a href="stok.html" class="btn">➕ Tambah Stok</a>
+            <a href="tracking.html" class="btn">🚚 Cek Tracking</a>
+        </div>
+
+        <!-- DATA TERBARU -->
+        <div class="recent">
+            <h3>Data Terbaru</h3>
+            <ul id="recentList"></ul>
+        </div>
+
     </div>
 
 </div>
 
-<script src="js/script.js"></script>
+<script src="js/load.js" defer></script>
+<script src="js/script.js" defer></script>
+
 </body>
 </html>

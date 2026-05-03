@@ -9,27 +9,37 @@
 </head>
 <body>
 
-<div class="stok-container">
+<div class="layout">
 
-    <h2>📦 Stok Bahan Ajar</h2>
+    <!-- SIDEBAR -->
+    <div id="sidebar-container"></div>
 
-    <!-- CARD LIST -->
-    <div id="listStok" class="card-list"></div>
+    <!-- MAIN -->
+    <div class="main">
 
-    <!-- FORM TAMBAH -->
-    <div class="form-box">
-        <h3>Tambah Data</h3>
+        <h1>📦 Stok Bahan Ajar</h1>
 
-        <input id="kode" placeholder="Kode Barang">
-        <input id="nama" placeholder="Nama Barang">
-        <input id="stok" placeholder="Jumlah Stok">
+        <!-- LIST DATA -->
+        <div id="listStok" class="card-list"></div>
 
-        <button onclick="tambahData()">Tambah</button>
+        <!-- FORM -->
+        <div class="form-box">
+            <h3>Tambah Data</h3>
+
+            <input id="kode" placeholder="Kode Barang">
+            <input id="nama" placeholder="Nama Barang">
+            <input id="stok" placeholder="Jumlah Stok">
+
+            <button onclick="tambahData()">Tambah</button>
+        </div>
+
     </div>
 
 </div>
 
-<script src="js/data.js"></script>
-<script src="js/script.js"></script>
+<script src="js/load.js" defer></script>
+<script src="js/data.js" defer></script>
+<script src="js/script.js" defer></script>
+
 </body>
 </html>
