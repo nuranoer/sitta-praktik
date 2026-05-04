@@ -1,3 +1,77 @@
+body {
+    font-family: Arial;
+    background: #f0f0f0;
+}
+
+/* BOX LOGIN */
+.login-box {
+    width: 350px;
+    background: #eee;
+    padding: 30px;
+    margin: 80px auto;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* TITLE */
+.login-box h2 {
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* INPUT GROUP */
+.input-group {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #aaa;
+    margin-bottom: 20px;
+}
+
+.input-group i {
+    margin-right: 10px;
+    color: #666;
+}
+
+.input-group input {
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+    width: 100%;
+}
+
+/* LINK */
+.link {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.link.center {
+    text-align: center;
+}
+
+.link a {
+    font-size: 14px;
+    color: #3498db;
+    text-decoration: none;
+}
+
+/* BUTTON */
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    background: #e6b84c;
+    border: none;
+    border-radius: 5px;
+    color: #333;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-login:hover {
+    background: #d4a63f;
+}
+
 /* RESET */
 * {
     margin: 0;
@@ -270,4 +344,93 @@ body {
     position: absolute;
     left: -19px;
     top: 5px;
+}
+
+/* MONITORING DO */
+.monitoring-list {
+    margin-top: 20px;
+    display: grid;
+    gap: 15px;
+}
+
+.monitoring-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.status {
+    padding: 5px 12px;
+    border-radius: 20px;
+    color: white;
+    font-size: 12px;
+}
+
+.status.kirim {
+    background: #ff9800;
+}
+
+.status.sampai {
+    background: #4caf50;
+}
+
+.status.pending {
+    background: #f44336;
+}
+
+/* REKAP */
+.rekap-container {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.rekap-box {
+    flex: 1;
+    background: linear-gradient(135deg, #3b4cca, #5a67d8);
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.rekap-box h2 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+/* HISTORI */
+.history-list {
+    margin-top: 20px;
+    border-left: 3px solid #3b4cca;
+    padding-left: 20px;
+}
+
+.history-item {
+    margin-bottom: 15px;
+    position: relative;
+    background: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+}
+
+.history-item::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    background: #3b4cca;
+    border-radius: 50%;
+    position: absolute;
+    left: -26px;
+    top: 12px;
+}
+
+.history-time {
+    font-size: 12px;
+    color: #777;
 }
